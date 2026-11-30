@@ -1,9 +1,7 @@
 # Advent of Code 2026
 
-Practising my acquired knowledge of `rust`.
-
-*⚠️ NOTE ⚠️* Most of these solutions are uploaded without any sort of cleanup, so
-lower expectations on code readibility and abstraction.
+Most of these solutions are uploaded without any sort of cleanup, so lower
+expectations on code readibility and abstraction.
 
 Like last year, I am using the
 [advent-of-code-rust](https://github.com/fspoettel/advent-of-code-rust)
@@ -11,6 +9,11 @@ template.
 
 No LLM has been involved in the development of the solutions. (Because what
 would be the point of that)
+
+## Previous years:
+
+- [2025 - also this rusty language](https://github.com/enricava/aoc25)
+- [2024 - go gave me a headache but was super fun](https://github.com/enricava/aoc24)
 
 ## Running
 
