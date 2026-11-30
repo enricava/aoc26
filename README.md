@@ -1,0 +1,42 @@
+# Advent of Code 2026
+
+Practising my acquired knowledge of `rust`.
+
+*⚠️ NOTE ⚠️* Most of these solutions are uploaded without any sort of cleanup, so
+lower expectations on code readibility and abstraction.
+
+Like last year, I am using the
+[advent-of-code-rust](https://github.com/fspoettel/advent-of-code-rust)
+template.
+
+No LLM has been involved in the development of the solutions. (Because what
+would be the point of that)
+
+## Running
+
+```fish
+# Simplest way to scaffold a day.
+cargo today
+
+# Scaffold a day and download its input.
+cargo scaffold <day> --download
+
+# Solve / submit.
+cargo solve <day> [--release] [--submit]
+
+# Time / benchmark.
+cargo time <day> [--all] [--store]
+
+# Profile (I use samply)
+samply record --rate 100 cargo solve 3
+```
+
+## Testing
+
+```fish
+cargo test
+```
+
+## When will I get bored?
+
+- [ ] Day1
