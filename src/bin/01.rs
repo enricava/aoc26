@@ -20,24 +20,20 @@ fn count_order(input: &str) -> Vec<u16> {
 }
 
 pub fn part_one(input: &str) -> Option<u64> {
-    let sorted = count_order(input);
-    let mut acc: u64 = 1;
-    for i in 0..=2 {
-        acc *= sorted[i] as u64
-    }
-
-    Some(acc)
+    let res = count_order(input)
+        .iter()
+        .take(3)
+        .fold(1, |acc, &next| acc * next as u64);
+    Some(res)
 }
 
 pub fn part_two(input: &str) -> Option<u64> {
-    let sorted = count_order(input);
-    let mut acc: u64 = 1;
-    let n = sorted.len();
-    for i in 0..=2 {
-        acc *= sorted[n - i - 1] as u64
-    }
-
-    Some(acc)
+    let res = count_order(input)
+        .iter()
+        .rev()
+        .take(3)
+        .fold(1, |acc, &next| acc * next as u64);
+    Some(res)
 }
 
 #[cfg(test)]
