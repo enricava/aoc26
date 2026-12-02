@@ -43,4 +43,4 @@ cargo test
 ## When will I get bored?
 
 - [x] Day1
-- [ ] Day2
+- [x] Day2
