@@ -27,11 +27,25 @@ pub fn part_one(input: &str) -> Option<u64> {
     Some(acc)
 }
 
-/// Naive: Sort and pass to part1
+/// Naive:
 ///
-/// Fast: Count how often we jump the max distance for each kind of letter
-/// (number of same letters - 1), then calculate the jumped distance when switching
-/// letters.
+/// Sort in order of r, v, etc. and pass back to part 1 (probably slow).
+///
+/// Fast:
+///
+/// For the naive we would sort as r^n_r, v^n_v, etc. and then replay the
+/// algorithm.
+///
+/// However, we can multiply to avoid very similar jumps that we know we are
+/// going to make:
+///
+///  - How often we jump the max distance for each letter is (n_letter -
+/// 1)*max_jump.
+///
+///  - Then, the jumps we take when switching between two maximally distant
+/// letters are always (max_jump - 1) - "number of missing letters in-between".
+///
+/// This one was a bit tricky to think.
 pub fn part_two(input: &str) -> Option<u64> {
     let mut counts: HashMap<u8, u16> = HashMap::new();
 
