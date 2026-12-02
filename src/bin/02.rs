@@ -54,19 +54,24 @@ pub fn part_two(input: &str) -> Option<u64> {
     }
 
     const KEYS: [u8; 6] = [b'r', b'v', b'b', b'g', b'y', b'o'];
+    const MAX_JUMP: u64 = KEYS.len() as u64;
 
-    let dist: u64 = counts.values().fold(0, |acc, &count| {
-        acc + (count as u64 - 1) * KEYS.len() as u64
-    });
+    // Count the distance for repeated letters.
+    let dist: u64 = counts
+        .values()
+        .fold(0, |acc, &count| acc + (count as u64 - 1) * MAX_JUMP);
 
+    // Count the jumps between different letters.
     let mut acc_jumps = 0;
-    let mut jump: u64 = KEYS.len() as u64 - 1;
+    let mut jump: u64 = MAX_JUMP - 1;
     for k in KEYS {
         if !counts.contains_key(&k) {
+            // The gap is one less letter wide.
             jump = jump - 1;
         } else {
+            // Count the gap, jump to the next letter.
             acc_jumps += jump;
-            jump = KEYS.len() as u64 - 1;
+            jump = MAX_JUMP - 1;
         }
     }
 
