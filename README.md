@@ -30,8 +30,8 @@ cargo solve <day> [--release] [--submit]
 # Time / benchmark.
 cargo time <day> [--all] [--store]
 
-# Profile (I use samply)
-samply record --rate 100 cargo solve 3
+# Profile (I use samply, 100hz is default)
+samply record [--rate <rate hz>] cargo time <day>
 ```
 
 ## Testing
