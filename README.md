@@ -44,3 +44,11 @@ cargo test
 
 - [x] Day1
 - [x] Day2
+- [x] Day3
+  - [x] Part 1
+  - [ ] Part 2: I am too lazy to do this. I would traverse the matrix left to
+right, top to bottom then ray-cast to other trees anti-clockwise, using the ray
+as the first side, then completing the squares anti-clockwise.
+- [x] Day4: Had some trouble thinking of part 1.
+- [ ] Day5
+
